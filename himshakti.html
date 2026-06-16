@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HimShakti Food Processing Unit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAV ─────────────────────────────────── -->
+  <nav class="nav">
+    <div class="nav-brand">Him<span>Shakti</span></div>
+    <a class="nav-cta" href="#order">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+        <path
+          d="M12 0C5.373 0 0 5.373 0 12c0 2.136.558 4.14 1.535 5.877L.057 23.25l5.533-1.452A11.953 11.953 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.659-.52-5.17-1.426l-.371-.22-3.284.862.875-3.197-.241-.389A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+      </svg>
+      Order on WhatsApp
+    </a>
+  </nav>
+
+  <!-- ── HERO ────────────────────────────────── -->
+  <section class="hero">
+    <span class="hero-leaf">🌿</span>
+    <p class="hero-eyebrow">From the Himalayas to Your Home</p>
+    <h1 class="hero-title">Pure. <em>Natural.</em><br>Himalayan.</h1>
+    <p class="hero-tagline">Traditional food processing, rooted in the hills — bringing you honest flavours without
+      compromise.</p>
+    <div class="hero-btns">
+      <a class="btn-primary" href="#products">Browse Products</a>
+      <button class="btn-secondary" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">Our
+        Story ↓</button>
+    </div>
+  </section>
+
+  <!-- ── STORY ───────────────────────────────── -->
+  <section class="story" id="story">
+    <p class="section-eyebrow">Our Origin</p>
+    <h2 class="section-title">Born in the<br>Mountains</h2>
+    <div class="story-body">
+      <p>HimShakti was founded by a small group of hill farmers from Uttarakhand who wanted to do more than just grow —
+        they wanted to process, preserve, and share the richness of Himalayan produce with the rest of India.</p>
+      <p>Every product we make follows the same rule our grandmothers followed: no shortcuts, no artificial additives,
+        no compromise on origin. What you receive is what the mountain gives — nothing more, nothing less.</p>
+    </div>
+    <div class="story-badges">
+      <span class="badge">🏔 Himalayan Origin</span>
+      <span class="badge">🌱 No Preservatives</span>
+      <span class="badge light">Small Batch</span>
+      <span class="badge light">Farmer-Owned</span>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── PRODUCTS ────────────────────────────── -->
+  <section class="products" id="products">
+    <div class="section-header">
+      <p class="section-eyebrow">Our Products</p>
+      <h2 class="section-title">What We Make</h2>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <!-- Rendered by JS -->
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── ORDER CTA ───────────────────────────── -->
+  <section class="order-cta" id="order">
+    <p class="section-eyebrow">Ready to Order?</p>
+    <h2 class="section-title">Order Directly<br>on WhatsApp</h2>
+    <p>No apps, no accounts. Just message us and we'll take care of the rest — fast, personal, and reliable.</p>
+    <a id="mainOrderBtn" class="btn-whatsapp" href="#" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+        <path
+          d="M12 0C5.373 0 0 5.373 0 12c0 2.136.558 4.14 1.535 5.877L.057 23.25l5.533-1.452A11.953 11.953 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.659-.52-5.17-1.426l-.371-.22-3.284.862.875-3.197-.241-.389A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+      </svg>
+      Chat with Us on WhatsApp
+    </a>
+  </section>
+
+  <!-- ── CONTACT ─────────────────────────────── -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <p class="section-eyebrow">Get in Touch</p>
+      <h2 class="section-title">Find Us</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-card-title">Location</div>
+          <div class="contact-card-body">HimShakti Food Processing Unit<br>Village Tharali, Chamoli
+            District<br>Uttarakhand – 246482</div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">📱</div>
+        <div>
+          <div class="contact-card-title">WhatsApp & Phone</div>
+          <div class="contact-card-body">
+            <a href="https://wa.me/919876543210" target="_blank">+91 98765 43210</a><br>
+            Mon–Sat, 9 AM – 6 PM IST
+          </div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <div class="contact-card-title">Email</div>
+          <div class="contact-card-body">
+            <a href="mailto:orders@himshakti.in">orders@himshakti.in</a><br>
+            We respond within 24 hours
+          </div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">🚚</div>
+        <div>
+          <div class="contact-card-title">Delivery</div>
+          <div class="contact-card-body">Pan-India delivery via Speed Post & courier. Orders dispatched within 2 working
+            days.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ──────────────────────────────── -->
+  <footer class="footer">
+    <strong>HimShakti Food Processing Unit</strong><br>
+    Tharali, Chamoli, Uttarakhand &nbsp;·&nbsp; FSSAI Reg. 10012345000001<br>
+    © 2025 HimShakti. All rights reserved.
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // ── Product data ───────────────────────────
+    const PHONE = '919876543210'; // Replace with actual WhatsApp number
+
+    const products = [
+      {
+        emoji: '🍯',
+        name: 'Wild Himalayan Honey',
+        weight: '500 g',
+        price: '₹420',
+        desc: 'Raw, unfiltered honey from high-altitude wildflowers. Deep amber, rich in enzymes.',
+      },
+      {
+        emoji: '🌶',
+        name: 'Jakhya Spice Mix',
+        weight: '100 g',
+        price: '₹110',
+        desc: 'The iconic Garhwali tempering spice. Earthy, nutty, and irreplaceable in dal & sabzi.',
+      },
+      {
+        emoji: '🌾',
+        name: 'Mandua (Ragi) Flour',
+        weight: '1 kg',
+        price: '₹160',
+        desc: 'Stone-ground finger millet from terraced hill farms. High calcium, low GI.',
+      },
+      {
+        emoji: '🫙',
+        name: 'Kafal Berry Jam',
+        weight: '250 g',
+        price: '₹240',
+        desc: 'Made from hand-picked kafal berries. Sweet-tart, seasonal, and completely natural.',
+      },
+      {
+        emoji: '🧂',
+        name: 'Sendha Namak (Rock Salt)',
+        weight: '500 g',
+        price: '₹90',
+        desc: 'Unprocessed Himalayan pink rock salt, hand-harvested. Rich in trace minerals.',
+      },
+      {
+        emoji: '🫘',
+        name: 'Bhatt ki Dal (Black Soybean)',
+        weight: '500 g',
+        price: '₹130',
+        desc: 'Heritage black soybean of Kumaon. High protein, deep flavour, best in slow cooking.',
+      },
+    ];
+
+    // ── Render products ───────────────────────
+    const grid = document.getElementById('productGrid');
+    products.forEach(p => {
+      const msg = encodeURIComponent(
+        `Hello HimShakti! 🌿\n\nI'd like to order:\n📦 *${p.name}* – ${p.weight} @ ${p.price}\n\nPlease share availability and delivery details. Thank you!`
+      );
+      const wa = `https://wa.me/${PHONE}?text=${msg}`;
+      grid.innerHTML += `
+      <div class="product-card">
+        <div class="product-emoji">${p.emoji}</div>
+        <div class="product-name">${p.name}</div>
+        <div class="product-weight">${p.weight}</div>
+        <div class="product-desc">${p.desc}</div>
+        <div class="product-footer">
+          <span class="product-price">${p.price}</span>
+          <a class="product-order-btn" href="${wa}" target="_blank" rel="noopener">Order</a>
+        </div>
+      </div>`;
+    });
+
+    // ── Main WhatsApp CTA (general inquiry) ───
+    const generalMsg = encodeURIComponent(
+      `Hello HimShakti! 🌿\n\nI'd like to know more about your products and place an order. Could you please share your product list and delivery details? Thank you!`
+    );
+    document.getElementById('mainOrderBtn').href = `https://wa.me/${PHONE}?text=${generalMsg}`;
+
+    // ── Nav CTA WhatsApp ───────────────────────
+    document.querySelector('.nav-cta').href = `https://wa.me/${PHONE}?text=${generalMsg}`;
+
+    // ── Toast helper ──────────────────────────
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2800);
+    }
+
+    // ── Scroll-fade for nav shadow ─────────────
+    window.addEventListener('scroll', () => {
+      document.querySelector('.nav').style.boxShadow =
+        window.scrollY > 10 ? '0 2px 16px rgba(0,0,0,0.3)' : '0 2px 12px rgba(0,0,0,0.25)';
+    });
+  </script>
+</body>
+
+</html>
